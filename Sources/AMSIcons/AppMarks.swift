@@ -83,6 +83,8 @@ public enum AppMark: String, CaseIterable, Sendable {
     case simCardCharging
     // AMS Typing Tutors (27 Nov 2026): the course (graduation cap), the arcade (game controller), the daily streak (flame), the ghost, the quote
     case typingCourse, typingArcade, typingFlame, typingGhost, typingQuote
+    // AMS Shortcut Overview (30 Nov 2026): the cards come in front (a card with a key, in front of another)
+    case shortcutCardsFront
 
     /// What VoiceOver says when the mark stands alone.
     public var label: String {
@@ -340,6 +342,7 @@ public enum AppMark: String, CaseIterable, Sendable {
         case .typingFlame: return "Streak"
         case .typingGhost: return "Ghost"
         case .typingQuote: return "Quote"
+        case .shortcutCardsFront: return "Cards front"
         case .signalBars: return "Signal"
         case .modemBattery: return "Battery"
         case .speedArrows: return "Speed"
@@ -715,6 +718,7 @@ public enum AppMark: String, CaseIterable, Sendable {
         // AMS Typing Tutors (27 Nov 2026).
         case .typingCourse: return "M12 4.5 21.5 9 12 13.5 2.5 9Z M6.5 11.3V15c0 1.6 2.5 3 5.5 3s5.5-1.4 5.5-3v-3.7 M21.5 9v7 M21.5 16v2.5"
         case .typingArcade: return "M7 7.5h10a4.5 4.5 0 0 1 4.4 5.4l-.8 4a2.3 2.3 0 0 1-4 1L14.8 16H9.2l-1.8 1.9a2.3 2.3 0 0 1-4-1l-.8-4A4.5 4.5 0 0 1 7 7.5Z M7 10.2v3.6 M5.2 12h3.6 M15.5 11.2h.01 M18 13.2h.01"
+        case .shortcutCardsFront: return "M6.5 14.5h-1a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1 M10.5 8.5h8a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2Z M13 12h3a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1-1.5 1.5h-3a1.5 1.5 0 0 1-1.5-1.5v-1a1.5 1.5 0 0 1 1.5-1.5Z"
         case .typingFlame: return "M12 2.8c.4 3 5.8 5.4 5.8 11a5.8 5.8 0 0 1-11.6 0c0-2.3 1-4 2.4-5.4.2 1.6.9 2.6 1.8 3C10.2 9 10.8 5 12 2.8Z M12 19c-1.5 0-2.5-1-2.5-2.3 0-1.4 1.3-2.2 2.5-3.5 1.2 1.3 2.5 2.1 2.5 3.5 0 1.3-1 2.3-2.5 2.3Z"
         case .typingGhost: return "M5 18.5V11a7 7 0 0 1 14 0v7.5a2.33 2 0 0 1-4.67 0 2.33 2 0 0 1-4.66 0 2.33 2 0 0 1-4.67 0Z M9.5 11h.01 M14.5 11h.01"
         case .typingQuote: return "M3.6 15.2a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0-5.6 0 M9.2 15.2c0-3.8-1.4-6-3.8-7.4 M12.8 15.2a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0-5.6 0 M18.4 15.2c0-3.8-1.4-6-3.8-7.4"

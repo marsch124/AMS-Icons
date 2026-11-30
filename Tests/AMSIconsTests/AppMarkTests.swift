@@ -44,9 +44,9 @@ final class AppMarkTests: XCTestCase {
             "trainingWave",
             "simCard", "signalBars", "modemBattery", "speedArrows", "devices", "textMessage", "balanceCode", "newCard", "graphBars", "mapPin", "restart", "powerOff", "wifiWaves",
             "simCardCharging",
-            "typingCourse", "typingArcade", "typingFlame", "typingGhost", "typingQuote",
+            "typingCourse", "typingArcade", "typingFlame", "typingGhost", "typingQuote", "shortcutCardsFront",
         ])
-        XCTAssertEqual(AppMark.allCases.count, 265)
+        XCTAssertEqual(AppMark.allCases.count, 266)
     }
 
     func testEveryMarkKeepsTheHandDrawnRules() {
