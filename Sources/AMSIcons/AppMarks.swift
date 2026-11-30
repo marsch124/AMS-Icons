@@ -84,7 +84,7 @@ public enum AppMark: String, CaseIterable, Sendable {
     // AMS Typing Tutors (27 Nov 2026): the course (graduation cap), the arcade (game controller), the daily streak (flame), the ghost, the quote
     case typingCourse, typingArcade, typingFlame, typingGhost, typingQuote
     // AMS Shortcut Overview (30 Nov 2026): the cards come in front (a card with a key, in front of another)
-    case shortcutCardsFront
+    case shortcutCardsFront, shortcutAdd, shortcutSettings, shortcutCardsDesktop
 
     /// What VoiceOver says when the mark stands alone.
     public var label: String {
@@ -343,6 +343,9 @@ public enum AppMark: String, CaseIterable, Sendable {
         case .typingGhost: return "Ghost"
         case .typingQuote: return "Quote"
         case .shortcutCardsFront: return "Cards front"
+        case .shortcutAdd: return "Add key"
+        case .shortcutSettings: return "Sliders"
+        case .shortcutCardsDesktop: return "Cards desktop"
         case .signalBars: return "Signal"
         case .modemBattery: return "Battery"
         case .speedArrows: return "Speed"
@@ -719,6 +722,12 @@ public enum AppMark: String, CaseIterable, Sendable {
         case .typingCourse: return "M12 4.5 21.5 9 12 13.5 2.5 9Z M6.5 11.3V15c0 1.6 2.5 3 5.5 3s5.5-1.4 5.5-3v-3.7 M21.5 9v7 M21.5 16v2.5"
         case .typingArcade: return "M7 7.5h10a4.5 4.5 0 0 1 4.4 5.4l-.8 4a2.3 2.3 0 0 1-4 1L14.8 16H9.2l-1.8 1.9a2.3 2.3 0 0 1-4-1l-.8-4A4.5 4.5 0 0 1 7 7.5Z M7 10.2v3.6 M5.2 12h3.6 M15.5 11.2h.01 M18 13.2h.01"
         case .shortcutCardsFront: return "M6.5 14.5h-1a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1 M10.5 8.5h8a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2Z M13 12h3a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1-1.5 1.5h-3a1.5 1.5 0 0 1-1.5-1.5v-1a1.5 1.5 0 0 1 1.5-1.5Z"
+        // A keycap with a plus inside: add a shortcut.
+        case .shortcutAdd: return "M7 4.5h10a3.5 3.5 0 0 1 3.5 3.5v8a3.5 3.5 0 0 1-3.5 3.5H7A3.5 3.5 0 0 1 3.5 16V8A3.5 3.5 0 0 1 7 4.5Z M12 8.5v7 M8.5 12h7"
+        // Two sliders: the list and its settings.
+        case .shortcutSettings: return "M4 8h9 M17 8h3 M15 5.5v5 M4 16h3 M11 16h9 M9 13.5v5"
+        // A screen with a card along its bottom: the cards on the desktop.
+        case .shortcutCardsDesktop: return "M5.5 4h13a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z M9 20.5h6 M12 17v3.5 M8 10.5h8a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1v-1a1 1 0 0 1 1-1Z"
         case .typingFlame: return "M12 2.8c.4 3 5.8 5.4 5.8 11a5.8 5.8 0 0 1-11.6 0c0-2.3 1-4 2.4-5.4.2 1.6.9 2.6 1.8 3C10.2 9 10.8 5 12 2.8Z M12 19c-1.5 0-2.5-1-2.5-2.3 0-1.4 1.3-2.2 2.5-3.5 1.2 1.3 2.5 2.1 2.5 3.5 0 1.3-1 2.3-2.5 2.3Z"
         case .typingGhost: return "M5 18.5V11a7 7 0 0 1 14 0v7.5a2.33 2 0 0 1-4.67 0 2.33 2 0 0 1-4.66 0 2.33 2 0 0 1-4.67 0Z M9.5 11h.01 M14.5 11h.01"
         case .typingQuote: return "M3.6 15.2a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0-5.6 0 M9.2 15.2c0-3.8-1.4-6-3.8-7.4 M12.8 15.2a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0-5.6 0 M18.4 15.2c0-3.8-1.4-6-3.8-7.4"
