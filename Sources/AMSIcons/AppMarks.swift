@@ -85,6 +85,8 @@ public enum AppMark: String, CaseIterable, Sendable {
     case typingCourse, typingArcade, typingFlame, typingGhost, typingQuote
     // AMS Shortcut Overview (30 Nov 2026): the cards come in front (a card with a key, in front of another)
     case shortcutCardsFront, shortcutAdd, shortcutSettings, shortcutCardsDesktop
+    // AMS Shopping Companion (10 Dec 2026): a flag for "all shops done" (the tick in a circle stays "in the basket")
+    case shoppingFlag
 
     /// What VoiceOver says when the mark stands alone.
     public var label: String {
@@ -358,6 +360,7 @@ public enum AppMark: String, CaseIterable, Sendable {
         case .restart: return "Restart"
         case .powerOff: return "Power"
         case .wifiWaves: return "Wi-Fi"
+        case .shoppingFlag: return "All done"
         }
     }
 
@@ -743,6 +746,7 @@ public enum AppMark: String, CaseIterable, Sendable {
         case .restart: return "M4.5 12a7.5 7.5 0 1 0 2.2-5.3 M4.5 4.5v4.2h4.2"
         case .powerOff: return "M12 3v8.5 M7.5 6.2a7.5 7.5 0 1 0 9 0"
         case .wifiWaves: return "M2.5 9.5a14 14 0 0 1 19 0 M5.5 13a9.5 9.5 0 0 1 13 0 M8.5 16.4a5 5 0 0 1 7 0 M12 19.8h.01"
+        case .shoppingFlag: return "M6.5 20.5V4 M6.5 4.5h11l-2.5 4 2.5 4h-11"
         }
     }
 }
