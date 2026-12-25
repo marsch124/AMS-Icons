@@ -87,6 +87,8 @@ public enum AppMark: String, CaseIterable, Sendable {
     case shortcutCardsFront, shortcutAdd, shortcutSettings, shortcutCardsDesktop
     // AMS Shopping Companion (10 Dec 2026): a flag for "all shops done" (the tick in a circle stays "in the basket")
     case shoppingFlag
+    // AMS Manual Expenses (25 Dec 2026): who an expense was for, and how it was paid
+    case figureMan, figureWoman, figureCouple, coinPile, bankCard
 
     /// What VoiceOver says when the mark stands alone.
     public var label: String {
@@ -361,6 +363,11 @@ public enum AppMark: String, CaseIterable, Sendable {
         case .powerOff: return "Power"
         case .wifiWaves: return "Wi-Fi"
         case .shoppingFlag: return "All done"
+        case .figureMan: return "Man"
+        case .figureWoman: return "Woman"
+        case .figureCouple: return "Couple"
+        case .coinPile: return "Coins"
+        case .bankCard: return "Bank card"
         }
     }
 
@@ -747,6 +754,11 @@ public enum AppMark: String, CaseIterable, Sendable {
         case .powerOff: return "M12 3v8.5 M7.5 6.2a7.5 7.5 0 1 0 9 0"
         case .wifiWaves: return "M2.5 9.5a14 14 0 0 1 19 0 M5.5 13a9.5 9.5 0 0 1 13 0 M8.5 16.4a5 5 0 0 1 7 0 M12 19.8h.01"
         case .shoppingFlag: return "M6.5 20.5V4 M6.5 4.5h11l-2.5 4 2.5 4h-11"
+        case .figureMan: return "M9.7 4.5a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0-4.6 0 M8 14.5V11.2Q8 9.4 10 9.4H14Q16 9.4 16 11.2V14.5 M10.3 13V21.8 M13.7 13V21.8"
+        case .figureWoman: return "M9.7 4.5a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0-4.6 0 M10.7 9.4H13.3L16.4 17H7.6Z M10.5 17V21.8 M13.5 17V21.8"
+        case .figureCouple: return "M3.7 4.5a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0-4.6 0 M2 14.5V11.2Q2 9.4 4 9.4H8Q10 9.4 10 11.2V14.5 M4.3 13V21.8 M7.7 13V21.8 M15.3 4.5a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0-4.6 0 M16.3 9.4H18.9L22 17H13.2Z M16.1 17V21.8 M19.1 17V21.8"
+        case .coinPile: return "M4 6.4a8 2.8 0 1 0 16 0a8 2.8 0 1 0-16 0 M4 6.4V8.2C4 12 20 12 20 8.2V6.4 M4 11.2V13C4 16.8 20 16.8 20 13V11.2 M4 16V17.8C4 21.6 20 21.6 20 17.8V16"
+        case .bankCard: return "M4.9 5h14.2a2.4 2.4 0 0 1 2.4 2.4v9.2a2.4 2.4 0 0 1-2.4 2.4H4.9a2.4 2.4 0 0 1-2.4-2.4V7.4a2.4 2.4 0 0 1 2.4-2.4Z M2.5 9.6H21.5 M6.2 15H10.5"
         }
     }
 }
