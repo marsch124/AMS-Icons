@@ -40,7 +40,7 @@ final class AppMarkTests: XCTestCase {
             "stewardKey", "stewardWheel", "stewardGrowth",
             "fan",
             "deckExplain",
-            "triBack", "triBike", "triBody", "triBreathing", "triCamera", "triCheck", "triClock", "triCloud", "triCounts", "triHeart", "triHike", "triMeditation", "triMic", "triMobility", "triOther", "triPen", "triPlan", "triPlus", "triProgress", "triRace", "triRowing", "triRun", "triSettings", "triShare", "triSki", "triStrength", "triStretch", "triSwim", "triSync", "triToday", "triWalk", "triYoga",
+            "triBack", "triBike", "triBody", "triBreathing", "triCamera", "triCheck", "triClock", "triCloud", "triCounts", "triHeart", "triHike", "triMeditation", "triMic", "triMobility", "triOther", "triPen", "triPlan", "triPlus", "triProgress", "triRace", "triRowing", "triRun", "triSettings", "triShare", "triSki", "triStrength", "triStretch", "triSwim", "triSync", "triThreeQuarters", "triToday", "triWalk", "triYoga",
             "trainingWave",
             "simCard", "signalBars", "modemBattery", "speedArrows", "devices", "textMessage", "balanceCode", "newCard", "graphBars", "mapPin", "restart", "powerOff", "wifiWaves",
             "simCardCharging",
@@ -48,7 +48,7 @@ final class AppMarkTests: XCTestCase {
             "shoppingFlag",
             "figureMan", "figureWoman", "figureCouple", "coinPile", "bankCard",
         ])
-        XCTAssertEqual(AppMark.allCases.count, 275)
+        XCTAssertEqual(AppMark.allCases.count, 276)
     }
 
     func testEveryMarkKeepsTheHandDrawnRules() {
