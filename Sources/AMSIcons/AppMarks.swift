@@ -335,7 +335,7 @@ public enum AppMark: String, CaseIterable, Sendable {
         case .triStretch: return "Tri stretch"
         case .triSwim: return "Tri swim"
         case .triSync: return "Tri sync"
-        case .triThreeQuarters: return "Tri three quarters"
+        case .triThreeQuarters: return "Three quarters"
         case .triToday: return "Tri today"
         case .triWalk: return "Tri walk"
         case .triYoga: return "Tri yoga"
